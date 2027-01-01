@@ -1,7 +1,7 @@
 ---
 title: Home
 hero:
-  image: /images/hero.jpg
+  image: /images/R1-04612-0017.jpg
   position: center
   overlay: 30
   text_color: light
