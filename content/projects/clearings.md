@@ -8,27 +8,14 @@ hero:
   overlay: 35
   text_color: light
   height: medium
-cover: /images/album-1.jpg
-quotes:
-  - text: An album like a walk in the first light of day.
-    source: Placeholder quote, culture radio
-bandcamp_url: https://bandcamp.com/
+cover: /images/Unbenannt-1920w.webp
 links:
-  - platform: spotify
-    url: https://open.spotify.com/
-  - platform: applemusic
-    url: https://music.apple.com/
-tracklist:
-  - Prelude at Dawn
-  - Clearing I
-  - Clearing II
-  - Dance of Shadows
-  - Evening Song
+  - platform: website
+    url: https://www.ensemblejedermensch.de/at--eine-welt-lebt-leer
 credits: |
-  Cello: First Last
-  Recording & mix: Example Studio
-  Cover image: Placeholder
-gallery_title: In the studio
+  Cello: Katerina Grushka
+  Harp: Alina Heinecker
+  Musical Direction, Mixing & Production: Daniela Elisabeth Koch
 gallery_style: stacked
 images:
   - image: /images/gallery-3.jpg
@@ -39,4 +26,4 @@ images:
     alt: Placeholder image – warm brown colour fields
     credit: Placeholder
 ---
-<p>Placeholder text: a few sentences about the album – what it's about, how it came about, and what connects the pieces.</p>
+Original composition and musical score created for a theatre production
