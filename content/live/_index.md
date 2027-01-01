@@ -1,7 +1,7 @@
 ---
 title: Concerts
 hero:
-  image: /images/header-live.jpg
+  image: /images/R1-08393-033A.jpg
   position: center
   overlay: 40
   text_color: light
