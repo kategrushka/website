@@ -16,6 +16,6 @@ buttons:
     url: /live/
   - label: Listen
     url: /projects/
-concerts_count: 3
+concerts_count: 0
 show_newsletter: false
 ---
