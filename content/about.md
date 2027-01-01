@@ -7,9 +7,9 @@ hero:
   overlay: 35
   text_color: light
   height: medium
-image: /images/portrait.jpg
+image: /images/grushka-29.jpg
 image_alt: Portrait with cello
-image_credit: Placeholder image
+image_credit: Tina Sosna
 downloads:
   - label: Press kit (PDF)
     file: /files/press-kit-sample.pdf
