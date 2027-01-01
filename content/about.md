@@ -2,8 +2,8 @@
 title: About
 description: Biography of the cellist.
 hero:
-  image: /images/header-about.jpg
-  position: center
+  image: /images/R1-04612-0009.jpg
+  position: center bottom
   overlay: 35
   text_color: light
   height: medium
